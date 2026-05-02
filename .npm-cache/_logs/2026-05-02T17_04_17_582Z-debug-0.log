@@ -1,0 +1,133 @@
+0 verbose cli D:\develop\nodejs\node.exe D:\develop\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.2.4
+2 info using node@v20.11.0
+3 timing npm:load:whichnode Completed in 2ms
+4 timing config:load:defaults Completed in 2ms
+5 timing config:load:file:D:\develop\nodejs\node_modules\npm\npmrc Completed in 3ms
+6 timing config:load:builtin Completed in 3ms
+7 timing config:load:cli Completed in 2ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:D:\Code\计算机组成原理-可视化\.npmrc Completed in 0ms
+10 timing config:load:project Completed in 2ms
+11 timing config:load:file:C:\Users\22060\.npmrc Completed in 0ms
+12 timing config:load:user Completed in 0ms
+13 timing config:load:file:D:\develop\nodejs\node_global\etc\npmrc Completed in 1ms
+14 timing config:load:global Completed in 1ms
+15 timing config:load:setEnvs Completed in 0ms
+16 timing config:load Completed in 10ms
+17 timing npm:load:configload Completed in 10ms
+18 timing config:load:flatten Completed in 2ms
+19 timing npm:load:mkdirpcache Completed in 1ms
+20 timing npm:load:mkdirplogs Completed in 0ms
+21 verbose title npm install @vitejs/plugin-react
+22 verbose argv "install" "--save-dev" "@vitejs/plugin-react" "--cache" ".npm-cache"
+23 timing npm:load:setTitle Completed in 1ms
+24 timing npm:load:display Completed in 0ms
+25 verbose logfile logs-max:10 dir:D:\Code\计算机组成原理-可视化\.npm-cache\_logs\2026-05-02T17_04_17_582Z-
+26 verbose logfile D:\Code\计算机组成原理-可视化\.npm-cache\_logs\2026-05-02T17_04_17_582Z-debug-0.log
+27 timing npm:load:logFile Completed in 9ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 52ms
+31 timing arborist:ctor Completed in 0ms
+32 silly logfile done cleaning log files
+33 timing idealTree:init Completed in 26ms
+34 timing idealTree:userRequests Completed in 1ms
+35 silly idealTree buildDeps
+36 silly fetch manifest @vitejs/plugin-react@*
+37 timing arborist:ctor Completed in 0ms
+38 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fplugin-react 1011ms (cache miss)
+39 silly fetch manifest @rolldown/plugin-babel@^0.1.7 || ^0.2.0
+40 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fplugin-babel 499ms (cache miss)
+41 silly fetch manifest @babel/core@^7.29.0 || ^8.0.0-rc.1
+42 silly fetch manifest @babel/plugin-transform-runtime@^7.29.0 || ^8.0.0-rc.1
+43 http fetch GET 200 https://registry.npmmirror.com/@babel%2fplugin-transform-runtime 113110ms attempt #3 (cache miss)
+44 silly fetch manifest @babel/core@^7.0.0-0
+45 http fetch GET 200 https://registry.npmmirror.com/@babel%2fcore 392ms (cache miss)
+46 silly fetch manifest @babel/runtime@^7.27.0 || ^8.0.0-rc.1
+47 http fetch GET 200 https://registry.npmmirror.com/@babel%2fruntime 322ms (cache miss)
+48 silly fetch manifest rolldown@^1.0.0-rc.5
+49 http fetch GET 200 https://registry.npmmirror.com/rolldown 2282ms (cache revalidated)
+50 silly fetch manifest vite@^5.4.21
+51 http fetch GET 200 https://registry.npmmirror.com/vite 506ms (cache revalidated)
+52 silly fetch manifest vite@^8.0.0
+53 silly fetch manifest @types/node@^18.0.0 || >=20.0.0
+54 http fetch GET 200 https://registry.npmmirror.com/@types%2fnode 281ms (cache revalidated)
+55 silly fetch manifest less@*
+56 http fetch GET 200 https://registry.npmmirror.com/less 781ms (cache revalidated)
+57 silly fetch manifest lightningcss@^1.21.0
+58 http fetch GET 200 https://registry.npmmirror.com/lightningcss 10277ms (cache revalidated)
+59 silly fetch manifest sass@*
+60 http fetch GET 200 https://registry.npmmirror.com/sass 536ms (cache revalidated)
+61 silly fetch manifest sass-embedded@*
+62 http fetch GET 200 https://registry.npmmirror.com/sass-embedded 509ms (cache revalidated)
+63 silly fetch manifest stylus@*
+64 http fetch GET 200 https://registry.npmmirror.com/stylus 487ms (cache revalidated)
+65 silly fetch manifest sugarss@*
+66 http fetch GET 200 https://registry.npmmirror.com/sugarss 1624ms (cache revalidated)
+67 silly fetch manifest postcss@^8.3.3
+68 http fetch GET 200 https://registry.npmmirror.com/postcss 6531ms (cache revalidated)
+69 silly fetch manifest terser@^5.4.0
+70 http fetch GET 200 https://registry.npmmirror.com/terser 272ms (cache revalidated)
+71 silly fetch manifest babel-plugin-react-compiler@^1.0.0
+72 http fetch GET 200 https://registry.npmmirror.com/babel-plugin-react-compiler 1529ms (cache miss)
+73 silly fetch manifest @types/node@^20.19.0 || >=22.12.0
+74 silly fetch manifest @vitejs/devtools@^0.1.0
+75 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fdevtools 1687ms (cache revalidated)
+76 silly fetch manifest esbuild@^0.27.0 || ^0.28.0
+77 http fetch GET 200 https://registry.npmmirror.com/esbuild 499ms (cache revalidated)
+78 silly fetch manifest jiti@>=1.21.0
+79 http fetch GET 200 https://registry.npmmirror.com/jiti 269ms (cache revalidated)
+80 silly fetch manifest less@^4.0.0
+81 silly fetch manifest sass@^1.70.0
+82 silly fetch manifest sass-embedded@^1.70.0
+83 silly fetch manifest stylus@>=0.54.8
+84 silly fetch manifest sugarss@^5.0.0
+85 silly fetch manifest terser@^5.16.0
+86 silly fetch manifest tsx@^4.8.1
+87 http fetch GET 200 https://registry.npmmirror.com/tsx 963ms (cache revalidated)
+88 silly fetch manifest yaml@^2.4.2
+89 http fetch GET 200 https://registry.npmmirror.com/yaml 271ms (cache revalidated)
+90 timing idealTree Completed in 267956ms
+91 timing command:install Completed in 267963ms
+92 verbose stack Error: unable to resolve dependency tree
+92 verbose stack     at #failPeerConflict (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1376:25)
+92 verbose stack     at #loadPeerSet (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1369:29)
+92 verbose stack     at async #buildDepStep (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:917:11)
+92 verbose stack     at async Arborist.buildIdealTree (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:196:7)
+92 verbose stack     at async Promise.all (index 1)
+92 verbose stack     at async Arborist.reify (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:159:5)
+92 verbose stack     at async Install.exec (D:\develop\nodejs\node_modules\npm\lib\commands\install.js:152:5)
+92 verbose stack     at async module.exports (D:\develop\nodejs\node_modules\npm\lib\cli-entry.js:61:5)
+93 verbose cwd D:\Code\计算机组成原理-可视化
+94 verbose Windows_NT 10.0.26200
+95 verbose node v20.11.0
+96 verbose npm  v10.2.4
+97 error code ERESOLVE
+98 error ERESOLVE unable to resolve dependency tree
+99 error
+100 error While resolving: undefined@undefined
+100 error Found: vite@5.4.21
+100 error node_modules/vite
+100 error   dev vite@"^5.4.21" from the root project
+100 error
+100 error Could not resolve dependency:
+100 error peer vite@"^8.0.0" from @vitejs/plugin-react@6.0.1
+100 error node_modules/@vitejs/plugin-react
+100 error   dev @vitejs/plugin-react@"*" from the root project
+100 error
+100 error Fix the upstream dependency conflict, or retry
+100 error this command with --force or --legacy-peer-deps
+100 error to accept an incorrect (and potentially broken) dependency resolution.
+101 error
+101 error
+101 error For a full report see:
+101 error D:\Code\计算机组成原理-可视化\.npm-cache\_logs\2026-05-02T17_04_17_582Z-eresolve-report.txt
+102 verbose exit 1
+103 timing npm Completed in 268244ms
+104 verbose unfinished npm timer reify 1777741457862
+105 verbose unfinished npm timer reify:loadTrees 1777741457865
+106 verbose unfinished npm timer idealTree:buildDeps 1777741457894
+107 verbose unfinished npm timer idealTree:#root 1777741457894
+108 verbose code 1
+109 error A complete log of this run can be found in: D:\Code\计算机组成原理-可视化\.npm-cache\_logs\2026-05-02T17_04_17_582Z-debug-0.log

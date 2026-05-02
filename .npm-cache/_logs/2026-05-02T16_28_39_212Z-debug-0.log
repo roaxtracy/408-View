@@ -1,0 +1,732 @@
+0 verbose cli D:\develop\nodejs\node.exe D:\develop\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.2.4
+2 info using node@v20.11.0
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 1ms
+5 timing config:load:file:D:\develop\nodejs\node_modules\npm\npmrc Completed in 3ms
+6 timing config:load:builtin Completed in 3ms
+7 timing config:load:cli Completed in 2ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:D:\Code\计算机组成原理-可视化\.npmrc Completed in 0ms
+10 timing config:load:project Completed in 1ms
+11 timing config:load:file:C:\Users\22060\.npmrc Completed in 0ms
+12 timing config:load:user Completed in 0ms
+13 timing config:load:file:D:\develop\nodejs\node_global\etc\npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 0ms
+16 timing config:load Completed in 8ms
+17 timing npm:load:configload Completed in 8ms
+18 timing config:load:flatten Completed in 2ms
+19 timing npm:load:mkdirpcache Completed in 0ms
+20 timing npm:load:mkdirplogs Completed in 0ms
+21 verbose title npm install vite@5
+22 verbose argv "install" "--save-dev" "vite@5" "--cache" "./.npm-cache"
+23 timing npm:load:setTitle Completed in 1ms
+24 timing npm:load:display Completed in 0ms
+25 verbose logfile logs-max:10 dir:D:\Code\计算机组成原理-可视化\.npm-cache\_logs\2026-05-02T16_28_39_212Z-
+26 verbose logfile D:\Code\计算机组成原理-可视化\.npm-cache\_logs\2026-05-02T16_28_39_212Z-debug-0.log
+27 timing npm:load:logFile Completed in 7ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 48ms
+31 timing arborist:ctor Completed in 1ms
+32 silly logfile done cleaning log files
+33 timing idealTree:init Completed in 20ms
+34 timing idealTree:userRequests Completed in 0ms
+35 silly idealTree buildDeps
+36 silly fetch manifest vite@5
+37 timing arborist:ctor Completed in 0ms
+38 http fetch GET 200 https://registry.npmmirror.com/vite 15ms (cache hit)
+39 silly fetch manifest @types/node@^18.0.0 || >=20.0.0
+40 http fetch GET 200 https://registry.npmmirror.com/@types%2fnode 6ms (cache hit)
+41 silly fetch manifest less@*
+42 http fetch GET 200 https://registry.npmmirror.com/less 4ms (cache hit)
+43 silly fetch manifest lightningcss@^1.21.0
+44 http fetch GET 200 https://registry.npmmirror.com/lightningcss 5ms (cache hit)
+45 silly fetch manifest sass@*
+46 http fetch GET 200 https://registry.npmmirror.com/sass 6ms (cache hit)
+47 silly fetch manifest sass-embedded@*
+48 http fetch GET 200 https://registry.npmmirror.com/sass-embedded 5ms (cache hit)
+49 silly fetch manifest stylus@*
+50 http fetch GET 200 https://registry.npmmirror.com/stylus 4ms (cache hit)
+51 silly fetch manifest sugarss@*
+52 http fetch GET 200 https://registry.npmmirror.com/sugarss 4ms (cache hit)
+53 silly fetch manifest postcss@^8.3.3
+54 http fetch GET 200 https://registry.npmmirror.com/postcss 4ms (cache hit)
+55 silly fetch manifest terser@^5.4.0
+56 http fetch GET 200 https://registry.npmmirror.com/terser 3ms (cache hit)
+57 silly placeDep ROOT vite@5.4.21 REPLACE for:  want: 5
+58 silly fetch manifest esbuild@^0.21.3
+59 silly fetch manifest rollup@^4.20.0
+60 http fetch GET 200 https://registry.npmmirror.com/esbuild 46ms (cache hit)
+61 http fetch GET 200 https://registry.npmmirror.com/rollup 1443ms (cache miss)
+62 timing idealTree:#root Completed in 1563ms
+63 silly placeDep ROOT esbuild@0.21.5 OK for: vite@5.4.21 want: ^0.21.3
+64 silly fetch manifest @esbuild/aix-ppc64@0.21.5
+65 silly fetch manifest @esbuild/android-arm@0.21.5
+66 silly fetch manifest @esbuild/android-arm64@0.21.5
+67 silly fetch manifest @esbuild/android-x64@0.21.5
+68 silly fetch manifest @esbuild/darwin-arm64@0.21.5
+69 silly fetch manifest @esbuild/darwin-x64@0.21.5
+70 silly fetch manifest @esbuild/freebsd-arm64@0.21.5
+71 silly fetch manifest @esbuild/freebsd-x64@0.21.5
+72 silly fetch manifest @esbuild/linux-arm@0.21.5
+73 silly fetch manifest @esbuild/linux-arm64@0.21.5
+74 silly fetch manifest @esbuild/linux-ia32@0.21.5
+75 silly fetch manifest @esbuild/linux-loong64@0.21.5
+76 silly fetch manifest @esbuild/linux-mips64el@0.21.5
+77 silly fetch manifest @esbuild/linux-ppc64@0.21.5
+78 silly fetch manifest @esbuild/linux-riscv64@0.21.5
+79 silly fetch manifest @esbuild/linux-s390x@0.21.5
+80 silly fetch manifest @esbuild/linux-x64@0.21.5
+81 silly fetch manifest @esbuild/netbsd-x64@0.21.5
+82 silly fetch manifest @esbuild/openbsd-x64@0.21.5
+83 silly fetch manifest @esbuild/sunos-x64@0.21.5
+84 silly fetch manifest @esbuild/win32-arm64@0.21.5
+85 silly fetch manifest @esbuild/win32-ia32@0.21.5
+86 silly fetch manifest @esbuild/win32-x64@0.21.5
+87 silly placeDep ROOT rollup@4.60.2 OK for: vite@5.4.21 want: ^4.20.0
+88 silly fetch manifest @types/estree@1.0.8
+89 silly fetch manifest @rollup/rollup-darwin-arm64@4.60.2
+90 silly fetch manifest @rollup/rollup-android-arm64@4.60.2
+91 silly fetch manifest @rollup/rollup-win32-arm64-msvc@4.60.2
+92 silly fetch manifest @rollup/rollup-freebsd-arm64@4.60.2
+93 silly fetch manifest @rollup/rollup-linux-arm64-gnu@4.60.2
+94 silly fetch manifest @rollup/rollup-linux-arm64-musl@4.60.2
+95 silly fetch manifest @rollup/rollup-android-arm-eabi@4.60.2
+96 silly fetch manifest @rollup/rollup-linux-arm-gnueabihf@4.60.2
+97 silly fetch manifest @rollup/rollup-linux-arm-musleabihf@4.60.2
+98 silly fetch manifest @rollup/rollup-win32-ia32-msvc@4.60.2
+99 silly fetch manifest @rollup/rollup-linux-loong64-gnu@4.60.2
+100 silly fetch manifest @rollup/rollup-linux-loong64-musl@4.60.2
+101 silly fetch manifest @rollup/rollup-linux-riscv64-gnu@4.60.2
+102 silly fetch manifest @rollup/rollup-linux-riscv64-musl@4.60.2
+103 silly fetch manifest @rollup/rollup-linux-ppc64-gnu@4.60.2
+104 silly fetch manifest @rollup/rollup-linux-ppc64-musl@4.60.2
+105 silly fetch manifest @rollup/rollup-linux-s390x-gnu@4.60.2
+106 silly fetch manifest @rollup/rollup-darwin-x64@4.60.2
+107 silly fetch manifest @rollup/rollup-win32-x64-gnu@4.60.2
+108 silly fetch manifest @rollup/rollup-win32-x64-msvc@4.60.2
+109 silly fetch manifest @rollup/rollup-freebsd-x64@4.60.2
+110 silly fetch manifest @rollup/rollup-linux-x64-gnu@4.60.2
+111 silly fetch manifest @rollup/rollup-linux-x64-musl@4.60.2
+112 silly fetch manifest @rollup/rollup-openbsd-x64@4.60.2
+113 silly fetch manifest @rollup/rollup-openharmony-arm64@4.60.2
+114 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-musl 1053ms (cache miss)
+115 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-openbsd-x64 1099ms (cache miss)
+116 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-openharmony-arm64 1137ms (cache miss)
+117 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-musl 1158ms (cache miss)
+118 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-freebsd-x64 1516ms (cache miss)
+119 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-freebsd-arm64 1545ms (cache miss)
+120 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-darwin-x64 1561ms (cache miss)
+121 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-s390x 1585ms (cache miss)
+122 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm64 1590ms (cache miss)
+123 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-x64-musl 1568ms (cache miss)
+124 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-ia32-msvc 1593ms (cache miss)
+125 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-x64 1602ms (cache miss)
+126 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-darwin-arm64 1604ms (cache miss)
+127 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-riscv64 1612ms (cache miss)
+128 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ppc64 1614ms (cache miss)
+129 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm-musleabihf 1609ms (cache miss)
+130 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm 1621ms (cache miss)
+131 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fsunos-x64 1623ms (cache miss)
+132 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm 1654ms (cache miss)
+133 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-android-arm64 1733ms (cache miss)
+134 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-s390x-gnu 1746ms (cache miss)
+135 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-x64-gnu 1806ms (cache miss)
+136 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 2007ms (cache miss)
+137 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-loong64-gnu 2004ms (cache miss)
+138 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-x64-msvc 2049ms (cache miss)
+139 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-android-arm-eabi 2183ms (cache miss)
+140 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm64 2446ms (cache miss)
+141 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 2777ms (cache miss)
+142 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-ppc64-gnu 3673ms (cache miss)
+143 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2faix-ppc64 3724ms (cache miss)
+144 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-win32-arm64-msvc 3889ms (cache miss)
+145 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-musl 5430ms (cache miss)
+146 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-loong64 6495ms (cache miss)
+147 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm-gnueabihf 7446ms (cache miss)
+148 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-x64-gnu 8676ms (cache miss)
+149 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-x64 8933ms (cache miss)
+150 http fetch GET 200 https://registry.npmmirror.com/@types%2festree 10902ms (cache miss)
+151 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ia32 11033ms (cache miss)
+152 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 11049ms (cache miss)
+153 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-arm64 11053ms (cache miss)
+154 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-x64 11068ms (cache miss)
+155 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-x64 11073ms (cache miss)
+156 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-gnu 11060ms (cache miss)
+157 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 11072ms (cache miss)
+158 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-ia32 11088ms (cache miss)
+159 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-arm64-gnu 12148ms (cache miss)
+160 http fetch GET 200 https://registry.npmmirror.com/@rollup%2frollup-linux-riscv64-musl 15634ms (cache miss)
+161 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 15879ms (cache miss)
+162 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-mips64el 40025ms (cache miss)
+163 timing idealTree:node_modules/vite Completed in 40033ms
+164 silly placeDep ROOT @esbuild/aix-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+165 silly placeDep ROOT @esbuild/android-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+166 silly placeDep ROOT @esbuild/android-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+167 silly placeDep ROOT @esbuild/android-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+168 silly placeDep ROOT @esbuild/darwin-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+169 silly placeDep ROOT @esbuild/darwin-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+170 silly placeDep ROOT @esbuild/freebsd-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+171 silly placeDep ROOT @esbuild/freebsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+172 silly placeDep ROOT @esbuild/linux-arm@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+173 silly placeDep ROOT @esbuild/linux-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+174 silly placeDep ROOT @esbuild/linux-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+175 silly placeDep ROOT @esbuild/linux-loong64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+176 silly placeDep ROOT @esbuild/linux-mips64el@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+177 silly placeDep ROOT @esbuild/linux-ppc64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+178 silly placeDep ROOT @esbuild/linux-riscv64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+179 silly placeDep ROOT @esbuild/linux-s390x@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+180 silly placeDep ROOT @esbuild/linux-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+181 silly placeDep ROOT @esbuild/netbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+182 silly placeDep ROOT @esbuild/openbsd-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+183 silly placeDep ROOT @esbuild/sunos-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+184 silly placeDep ROOT @esbuild/win32-arm64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+185 silly placeDep ROOT @esbuild/win32-ia32@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+186 silly placeDep ROOT @esbuild/win32-x64@0.21.5 OK for: esbuild@0.21.5 want: 0.21.5
+187 timing idealTree:node_modules/esbuild Completed in 13ms
+188 timing idealTree:node_modules/@esbuild/aix-ppc64 Completed in 0ms
+189 timing idealTree:node_modules/@esbuild/android-arm Completed in 0ms
+190 timing idealTree:node_modules/@esbuild/android-arm64 Completed in 0ms
+191 timing idealTree:node_modules/@esbuild/android-x64 Completed in 0ms
+192 timing idealTree:node_modules/@esbuild/darwin-arm64 Completed in 0ms
+193 timing idealTree:node_modules/@esbuild/darwin-x64 Completed in 0ms
+194 timing idealTree:node_modules/@esbuild/freebsd-arm64 Completed in 0ms
+195 timing idealTree:node_modules/@esbuild/freebsd-x64 Completed in 0ms
+196 timing idealTree:node_modules/@esbuild/linux-arm Completed in 0ms
+197 timing idealTree:node_modules/@esbuild/linux-arm64 Completed in 0ms
+198 timing idealTree:node_modules/@esbuild/linux-ia32 Completed in 0ms
+199 timing idealTree:node_modules/@esbuild/linux-loong64 Completed in 0ms
+200 timing idealTree:node_modules/@esbuild/linux-mips64el Completed in 0ms
+201 timing idealTree:node_modules/@esbuild/linux-ppc64 Completed in 0ms
+202 timing idealTree:node_modules/@esbuild/linux-riscv64 Completed in 0ms
+203 timing idealTree:node_modules/@esbuild/linux-s390x Completed in 0ms
+204 timing idealTree:node_modules/@esbuild/linux-x64 Completed in 0ms
+205 timing idealTree:node_modules/@esbuild/netbsd-x64 Completed in 0ms
+206 timing idealTree:node_modules/@esbuild/openbsd-x64 Completed in 0ms
+207 timing idealTree:node_modules/@esbuild/sunos-x64 Completed in 0ms
+208 timing idealTree:node_modules/@esbuild/win32-arm64 Completed in 0ms
+209 timing idealTree:node_modules/@esbuild/win32-ia32 Completed in 0ms
+210 timing idealTree:node_modules/@esbuild/win32-x64 Completed in 0ms
+211 silly placeDep ROOT @rollup/rollup-android-arm-eabi@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+212 silly placeDep ROOT @rollup/rollup-android-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+213 silly placeDep ROOT @rollup/rollup-darwin-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+214 silly placeDep ROOT @rollup/rollup-darwin-x64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+215 silly placeDep ROOT @rollup/rollup-freebsd-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+216 silly placeDep ROOT @rollup/rollup-freebsd-x64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+217 silly placeDep ROOT @rollup/rollup-linux-arm-gnueabihf@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+218 silly placeDep ROOT @rollup/rollup-linux-arm-musleabihf@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+219 silly placeDep ROOT @rollup/rollup-linux-arm64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+220 silly placeDep ROOT @rollup/rollup-linux-arm64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+221 silly placeDep ROOT @rollup/rollup-linux-loong64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+222 silly placeDep ROOT @rollup/rollup-linux-loong64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+223 silly placeDep ROOT @rollup/rollup-linux-ppc64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+224 silly placeDep ROOT @rollup/rollup-linux-ppc64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+225 silly placeDep ROOT @rollup/rollup-linux-riscv64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+226 silly placeDep ROOT @rollup/rollup-linux-riscv64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+227 silly placeDep ROOT @rollup/rollup-linux-s390x-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+228 silly placeDep ROOT @rollup/rollup-linux-x64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+229 silly placeDep ROOT @rollup/rollup-linux-x64-musl@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+230 silly placeDep ROOT @rollup/rollup-openbsd-x64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+231 silly placeDep ROOT @rollup/rollup-openharmony-arm64@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+232 silly placeDep ROOT @rollup/rollup-win32-arm64-msvc@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+233 silly placeDep ROOT @rollup/rollup-win32-ia32-msvc@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+234 silly placeDep ROOT @rollup/rollup-win32-x64-gnu@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+235 silly placeDep ROOT @rollup/rollup-win32-x64-msvc@4.60.2 OK for: rollup@4.60.2 want: 4.60.2
+236 silly placeDep ROOT @types/estree@1.0.8 OK for: rollup@4.60.2 want: 1.0.8
+237 timing idealTree:node_modules/rollup Completed in 19ms
+238 timing idealTree:node_modules/@rollup/rollup-android-arm-eabi Completed in 0ms
+239 timing idealTree:node_modules/@rollup/rollup-android-arm64 Completed in 0ms
+240 timing idealTree:node_modules/@rollup/rollup-darwin-arm64 Completed in 0ms
+241 timing idealTree:node_modules/@rollup/rollup-darwin-x64 Completed in 0ms
+242 timing idealTree:node_modules/@rollup/rollup-freebsd-arm64 Completed in 0ms
+243 timing idealTree:node_modules/@rollup/rollup-freebsd-x64 Completed in 0ms
+244 timing idealTree:node_modules/@rollup/rollup-linux-arm-gnueabihf Completed in 0ms
+245 timing idealTree:node_modules/@rollup/rollup-linux-arm-musleabihf Completed in 0ms
+246 timing idealTree:node_modules/@rollup/rollup-linux-arm64-gnu Completed in 0ms
+247 timing idealTree:node_modules/@rollup/rollup-linux-arm64-musl Completed in 0ms
+248 timing idealTree:node_modules/@rollup/rollup-linux-loong64-gnu Completed in 0ms
+249 timing idealTree:node_modules/@rollup/rollup-linux-loong64-musl Completed in 0ms
+250 timing idealTree:node_modules/@rollup/rollup-linux-ppc64-gnu Completed in 0ms
+251 timing idealTree:node_modules/@rollup/rollup-linux-ppc64-musl Completed in 0ms
+252 timing idealTree:node_modules/@rollup/rollup-linux-riscv64-gnu Completed in 0ms
+253 timing idealTree:node_modules/@rollup/rollup-linux-riscv64-musl Completed in 0ms
+254 timing idealTree:node_modules/@rollup/rollup-linux-s390x-gnu Completed in 0ms
+255 timing idealTree:node_modules/@rollup/rollup-linux-x64-gnu Completed in 0ms
+256 timing idealTree:node_modules/@rollup/rollup-linux-x64-musl Completed in 0ms
+257 timing idealTree:node_modules/@rollup/rollup-openbsd-x64 Completed in 0ms
+258 timing idealTree:node_modules/@rollup/rollup-openharmony-arm64 Completed in 0ms
+259 timing idealTree:node_modules/@rollup/rollup-win32-arm64-msvc Completed in 0ms
+260 timing idealTree:node_modules/@rollup/rollup-win32-ia32-msvc Completed in 0ms
+261 timing idealTree:node_modules/@rollup/rollup-win32-x64-gnu Completed in 0ms
+262 timing idealTree:node_modules/@rollup/rollup-win32-x64-msvc Completed in 0ms
+263 timing idealTree:node_modules/@types/estree Completed in 0ms
+264 timing idealTree:buildDeps Completed in 41631ms
+265 timing idealTree:fixDepFlags Completed in 0ms
+266 timing idealTree Completed in 41653ms
+267 timing reify:loadTrees Completed in 41653ms
+268 timing reify:diffTrees Completed in 2ms
+269 silly reify mark retired [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@oxc-project\\types' ]
+270 silly reify mark retired [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rolldown\\pluginutils' ]
+271 silly reify mark retired [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\fdir' ]
+272 silly reify mark retired [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\picomatch' ]
+273 silly reify mark retired [
+273 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\rolldown',
+273 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\rolldown',
+273 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\rolldown.cmd',
+273 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\rolldown.ps1'
+273 silly reify ]
+274 silly reify mark retired [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\tinyglobby' ]
+275 silly reify mark retired [
+275 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\vite',
+275 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\vite',
+275 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\vite.cmd',
+275 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\vite.ps1'
+275 silly reify ]
+276 silly reify moves {
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@oxc-project\\types': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@oxc-project\\.types-5ktpj1pA',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rolldown\\pluginutils': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rolldown\\.pluginutils-MZACAY93',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\fdir': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.fdir-QGXdeHdY',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\picomatch': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.picomatch-ClByuZZy',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\rolldown': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.rolldown-ucKTA40U',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\rolldown': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\.rolldown-AsUg67oe',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\rolldown.cmd': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\.rolldown.cmd-KkViyyzW',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\rolldown.ps1': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\.rolldown.ps1-SIkOLbdT',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\tinyglobby': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.tinyglobby-DaR7wfJ4',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\vite': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.vite-ToUC5Ohf',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\vite': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\.vite-Vnj46XBo',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\vite.cmd': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\.vite.cmd-kK3wg4xU',
+276 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\vite.ps1': 'D:\\Code\\计算机组成原理-可视化\\node_modules\\.bin\\.vite.ps1-gvNDGNjO'
+276 silly reify }
+277 timing reify:retireShallow Completed in 8ms
+278 timing reify:createSparse Completed in 12ms
+279 timing reify:loadBundles Completed in 0ms
+280 silly audit bulk request {
+280 silly audit   'detect-libc': [ '2.1.2' ],
+280 silly audit   fsevents: [ '2.3.3' ],
+280 silly audit   lightningcss: [ '1.32.0' ],
+280 silly audit   'lightningcss-android-arm64': [ '1.32.0' ],
+280 silly audit   'lightningcss-darwin-arm64': [ '1.32.0' ],
+280 silly audit   'lightningcss-darwin-x64': [ '1.32.0' ],
+280 silly audit   'lightningcss-freebsd-x64': [ '1.32.0' ],
+280 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.32.0' ],
+280 silly audit   'lightningcss-linux-arm64-gnu': [ '1.32.0' ],
+280 silly audit   'lightningcss-linux-arm64-musl': [ '1.32.0' ],
+280 silly audit   'lightningcss-linux-x64-gnu': [ '1.32.0' ],
+280 silly audit   'lightningcss-linux-x64-musl': [ '1.32.0' ],
+280 silly audit   'lightningcss-win32-arm64-msvc': [ '1.32.0' ],
+280 silly audit   'lightningcss-win32-x64-msvc': [ '1.32.0' ],
+280 silly audit   nanoid: [ '3.3.12' ],
+280 silly audit   picocolors: [ '1.1.1' ],
+280 silly audit   postcss: [ '8.5.13' ],
+280 silly audit   'source-map-js': [ '1.2.1' ],
+280 silly audit   vite: [ '5.4.21' ],
+280 silly audit   esbuild: [ '0.21.5' ],
+280 silly audit   rollup: [ '4.60.2' ],
+280 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+280 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+280 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+280 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+280 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+280 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+280 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+280 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+280 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+280 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+280 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+280 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+280 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+280 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+280 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+280 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-android-arm64': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.2' ],
+280 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.2' ],
+280 silly audit   '@types/estree': [ '1.0.8' ]
+280 silly audit }
+281 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-win32-ia32-msvc
+282 silly reify mark deleted [
+282 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+282 silly reify ]
+283 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-win32-arm64-msvc
+284 silly reify mark deleted [
+284 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+284 silly reify ]
+285 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-openharmony-arm64
+286 silly reify mark deleted [
+286 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-openharmony-arm64'
+286 silly reify ]
+287 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-openbsd-x64
+288 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-openbsd-x64' ]
+289 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-x64-musl
+290 silly reify mark deleted [
+290 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-x64-musl'
+290 silly reify ]
+291 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-x64-gnu
+292 silly reify mark deleted [
+292 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+292 silly reify ]
+293 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-s390x-gnu
+294 silly reify mark deleted [
+294 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+294 silly reify ]
+295 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-riscv64-musl
+296 silly reify mark deleted [
+296 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+296 silly reify ]
+297 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-riscv64-gnu
+298 silly reify mark deleted [
+298 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+298 silly reify ]
+299 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-ppc64-musl
+300 silly reify mark deleted [
+300 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+300 silly reify ]
+301 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-ppc64-gnu
+302 silly reify mark deleted [
+302 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+302 silly reify ]
+303 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-loong64-musl
+304 silly reify mark deleted [
+304 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+304 silly reify ]
+305 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-loong64-gnu
+306 silly reify mark deleted [
+306 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+306 silly reify ]
+307 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-arm64-musl
+308 silly reify mark deleted [
+308 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+308 silly reify ]
+309 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-arm64-gnu
+310 silly reify mark deleted [
+310 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+310 silly reify ]
+311 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-arm-musleabihf
+312 silly reify mark deleted [
+312 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+312 silly reify ]
+313 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-linux-arm-gnueabihf
+314 silly reify mark deleted [
+314 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+314 silly reify ]
+315 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-freebsd-x64
+316 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-freebsd-x64' ]
+317 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-freebsd-arm64
+318 silly reify mark deleted [
+318 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-freebsd-arm64'
+318 silly reify ]
+319 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-darwin-x64
+320 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-darwin-x64' ]
+321 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-darwin-arm64
+322 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-darwin-arm64' ]
+323 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-android-arm64
+324 silly reify mark deleted [
+324 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-android-arm64'
+324 silly reify ]
+325 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@rollup\rollup-android-arm-eabi
+326 silly reify mark deleted [
+326 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\@rollup\\rollup-android-arm-eabi'
+326 silly reify ]
+327 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\win32-ia32
+328 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\win32-ia32' ]
+329 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\win32-arm64
+330 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\win32-arm64' ]
+331 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\sunos-x64
+332 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\sunos-x64' ]
+333 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\openbsd-x64
+334 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\openbsd-x64' ]
+335 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\netbsd-x64
+336 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\netbsd-x64' ]
+337 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-x64
+338 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-x64' ]
+339 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-s390x
+340 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-s390x' ]
+341 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-riscv64
+342 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-riscv64' ]
+343 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-ppc64
+344 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-ppc64' ]
+345 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-mips64el
+346 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-mips64el' ]
+347 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-loong64
+348 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-loong64' ]
+349 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-ia32
+350 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-ia32' ]
+351 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-arm64
+352 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-arm64' ]
+353 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\linux-arm
+354 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\linux-arm' ]
+355 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\freebsd-x64
+356 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\freebsd-x64' ]
+357 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\freebsd-arm64
+358 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\freebsd-arm64' ]
+359 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\darwin-x64
+360 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\darwin-x64' ]
+361 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\darwin-arm64
+362 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\darwin-arm64' ]
+363 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\android-x64
+364 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\android-x64' ]
+365 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\android-arm64
+366 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\android-arm64' ]
+367 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\android-arm
+368 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\android-arm' ]
+369 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\@esbuild\aix-ppc64
+370 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\@esbuild\\aix-ppc64' ]
+371 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-win32-arm64-msvc
+372 silly reify mark deleted [
+372 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-win32-arm64-msvc'
+372 silly reify ]
+373 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-linux-x64-musl
+374 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-linux-x64-musl' ]
+375 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-linux-x64-gnu
+376 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-linux-x64-gnu' ]
+377 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-linux-arm64-musl
+378 silly reify mark deleted [
+378 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-linux-arm64-musl'
+378 silly reify ]
+379 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-linux-arm64-gnu
+380 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-linux-arm64-gnu' ]
+381 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-linux-arm-gnueabihf
+382 silly reify mark deleted [
+382 silly reify   'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-linux-arm-gnueabihf'
+382 silly reify ]
+383 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-freebsd-x64
+384 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-freebsd-x64' ]
+385 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-darwin-x64
+386 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-darwin-x64' ]
+387 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-darwin-arm64
+388 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-darwin-arm64' ]
+389 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\lightningcss-android-arm64
+390 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\lightningcss-android-arm64' ]
+391 verbose reify failed optional dependency D:\Code\计算机组成原理-可视化\node_modules\fsevents
+392 silly reify mark deleted [ 'D:\\Code\\计算机组成原理-可视化\\node_modules\\fsevents' ]
+393 timing reifyNode:node_modules/@rollup/rollup-win32-ia32-msvc Completed in 11ms
+394 timing reifyNode:node_modules/@rollup/rollup-win32-arm64-msvc Completed in 11ms
+395 timing reifyNode:node_modules/@rollup/rollup-openharmony-arm64 Completed in 11ms
+396 timing reifyNode:node_modules/@rollup/rollup-openbsd-x64 Completed in 11ms
+397 timing reifyNode:node_modules/@rollup/rollup-linux-x64-musl Completed in 11ms
+398 timing reifyNode:node_modules/@rollup/rollup-linux-x64-gnu Completed in 11ms
+399 timing reifyNode:node_modules/@rollup/rollup-linux-s390x-gnu Completed in 11ms
+400 timing reifyNode:node_modules/@rollup/rollup-linux-riscv64-musl Completed in 11ms
+401 timing reifyNode:node_modules/@rollup/rollup-linux-riscv64-gnu Completed in 11ms
+402 timing reifyNode:node_modules/@rollup/rollup-linux-ppc64-musl Completed in 11ms
+403 timing reifyNode:node_modules/@rollup/rollup-linux-ppc64-gnu Completed in 11ms
+404 timing reifyNode:node_modules/@rollup/rollup-linux-loong64-musl Completed in 11ms
+405 timing reifyNode:node_modules/@rollup/rollup-linux-loong64-gnu Completed in 11ms
+406 timing reifyNode:node_modules/@rollup/rollup-linux-arm64-musl Completed in 11ms
+407 timing reifyNode:node_modules/@rollup/rollup-linux-arm64-gnu Completed in 11ms
+408 timing reifyNode:node_modules/@rollup/rollup-linux-arm-musleabihf Completed in 11ms
+409 timing reifyNode:node_modules/@rollup/rollup-linux-arm-gnueabihf Completed in 11ms
+410 timing reifyNode:node_modules/@rollup/rollup-freebsd-x64 Completed in 11ms
+411 timing reifyNode:node_modules/@rollup/rollup-freebsd-arm64 Completed in 10ms
+412 timing reifyNode:node_modules/@rollup/rollup-darwin-x64 Completed in 10ms
+413 timing reifyNode:node_modules/@rollup/rollup-darwin-arm64 Completed in 10ms
+414 timing reifyNode:node_modules/@rollup/rollup-android-arm64 Completed in 10ms
+415 timing reifyNode:node_modules/@rollup/rollup-android-arm-eabi Completed in 10ms
+416 timing reifyNode:node_modules/@esbuild/win32-ia32 Completed in 10ms
+417 timing reifyNode:node_modules/@esbuild/win32-arm64 Completed in 10ms
+418 timing reifyNode:node_modules/@esbuild/sunos-x64 Completed in 10ms
+419 timing reifyNode:node_modules/@esbuild/openbsd-x64 Completed in 10ms
+420 timing reifyNode:node_modules/@esbuild/netbsd-x64 Completed in 10ms
+421 timing reifyNode:node_modules/@esbuild/linux-x64 Completed in 10ms
+422 timing reifyNode:node_modules/@esbuild/linux-s390x Completed in 11ms
+423 timing reifyNode:node_modules/@esbuild/linux-riscv64 Completed in 11ms
+424 timing reifyNode:node_modules/@esbuild/linux-ppc64 Completed in 11ms
+425 timing reifyNode:node_modules/@esbuild/linux-mips64el Completed in 11ms
+426 timing reifyNode:node_modules/@esbuild/linux-loong64 Completed in 11ms
+427 timing reifyNode:node_modules/@esbuild/linux-ia32 Completed in 11ms
+428 timing reifyNode:node_modules/@esbuild/linux-arm64 Completed in 11ms
+429 timing reifyNode:node_modules/@esbuild/linux-arm Completed in 11ms
+430 timing reifyNode:node_modules/@esbuild/freebsd-x64 Completed in 11ms
+431 timing reifyNode:node_modules/@esbuild/freebsd-arm64 Completed in 11ms
+432 timing reifyNode:node_modules/@esbuild/darwin-x64 Completed in 11ms
+433 timing reifyNode:node_modules/@esbuild/darwin-arm64 Completed in 11ms
+434 timing reifyNode:node_modules/@esbuild/android-x64 Completed in 11ms
+435 timing reifyNode:node_modules/@esbuild/android-arm64 Completed in 11ms
+436 timing reifyNode:node_modules/@esbuild/android-arm Completed in 11ms
+437 timing reifyNode:node_modules/@esbuild/aix-ppc64 Completed in 10ms
+438 timing reifyNode:node_modules/lightningcss-win32-arm64-msvc Completed in 10ms
+439 timing reifyNode:node_modules/lightningcss-linux-x64-musl Completed in 10ms
+440 timing reifyNode:node_modules/lightningcss-linux-x64-gnu Completed in 10ms
+441 timing reifyNode:node_modules/lightningcss-linux-arm64-musl Completed in 10ms
+442 timing reifyNode:node_modules/lightningcss-linux-arm64-gnu Completed in 10ms
+443 timing reifyNode:node_modules/lightningcss-linux-arm-gnueabihf Completed in 10ms
+444 timing reifyNode:node_modules/lightningcss-freebsd-x64 Completed in 10ms
+445 timing reifyNode:node_modules/lightningcss-darwin-x64 Completed in 10ms
+446 timing reifyNode:node_modules/lightningcss-darwin-arm64 Completed in 10ms
+447 timing reifyNode:node_modules/lightningcss-android-arm64 Completed in 10ms
+448 timing reifyNode:node_modules/fsevents Completed in 10ms
+449 silly tarball no local data for @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz. Extracting by manifest.
+450 silly tarball no local data for @types/estree@https://registry.npmmirror.com/@types/estree/-/estree-1.0.8.tgz. Extracting by manifest.
+451 silly tarball no local data for @rollup/rollup-win32-x64-gnu@https://registry.npmmirror.com/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.60.2.tgz. Extracting by manifest.
+452 silly tarball no local data for rollup@https://registry.npmmirror.com/rollup/-/rollup-4.60.2.tgz. Extracting by manifest.
+453 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://registry.npmmirror.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.60.2.tgz. Extracting by manifest.
+454 silly tarball no local data for vite@https://registry.npmmirror.com/vite/-/vite-5.4.21.tgz. Extracting by manifest.
+455 silly tarball no local data for esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.21.5.tgz. Extracting by manifest.
+456 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 282ms
+457 silly audit bulk request failed [object Object]
+458 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/audits/quick 279ms
+459 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/audits/quick - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+459 verbose audit error     at D:\develop\nodejs\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:95:15
+459 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+459 verbose audit error     at async [getReport] (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:335:21)
+459 verbose audit error     at async AuditReport.run (D:\develop\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:106:19) {
+459 verbose audit error   headers: [Object: null prototype] {
+459 verbose audit error     server: [ 'Tengine' ],
+459 verbose audit error     date: [ 'Sat, 02 May 2026 16:29:21 GMT' ],
+459 verbose audit error     'content-type': [ 'application/json' ],
+459 verbose audit error     'transfer-encoding': [ 'chunked' ],
+459 verbose audit error     connection: [ 'keep-alive' ],
+459 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+459 verbose audit error     via: [ 'ens-cache11.us37[,404666]' ],
+459 verbose audit error     'timing-allow-origin': [ '*' ],
+459 verbose audit error     eagleid: [ '9b66829f17777393615828461e' ],
+459 verbose audit error     'x-fetch-attempts': [ '1' ]
+459 verbose audit error   },
+459 verbose audit error   statusCode: 404,
+459 verbose audit error   code: 'E404',
+459 verbose audit error   method: 'POST',
+459 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/audits/quick',
+459 verbose audit error   body: {
+459 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+459 verbose audit error   },
+459 verbose audit error   pkgid: undefined
+459 verbose audit error }
+460 silly audit error [object Object]
+461 timing auditReport:getReport Completed in 576ms
+462 silly audit report null
+463 timing reify:audit Completed in 576ms
+464 http fetch GET 200 https://cdn.npmmirror.com/packages/%40types/estree/1.0.8/estree-1.0.8.tgz 1291ms (cache miss)
+465 timing reifyNode:node_modules/@types/estree Completed in 1308ms
+466 http fetch GET 200 https://cdn.npmmirror.com/packages/esbuild/0.21.5/esbuild-0.21.5.tgz 1423ms (cache miss)
+467 timing reifyNode:node_modules/esbuild Completed in 1442ms
+468 http fetch GET 200 https://cdn.npmmirror.com/packages/rollup/4.60.2/rollup-4.60.2.tgz 1816ms (cache miss)
+469 timing reifyNode:node_modules/rollup Completed in 1832ms
+470 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rollup/rollup-win32-x64-gnu/4.60.2/rollup-win32-x64-gnu-4.60.2.tgz 2040ms (cache miss)
+471 timing reifyNode:node_modules/@rollup/rollup-win32-x64-gnu Completed in 2057ms
+472 http fetch GET 200 https://cdn.npmmirror.com/packages/vite/5.4.21/vite-5.4.21.tgz 2088ms (cache miss)
+473 timing reifyNode:node_modules/vite Completed in 2105ms
+474 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rollup/rollup-win32-x64-msvc/4.60.2/rollup-win32-x64-msvc-4.60.2.tgz 2097ms (cache miss)
+475 timing reifyNode:node_modules/@rollup/rollup-win32-x64-msvc Completed in 2115ms
+476 http fetch GET 200 https://cdn.npmmirror.com/packages/%40esbuild/win32-x64/0.21.5/win32-x64-0.21.5.tgz 2579ms (cache miss)
+477 timing reifyNode:node_modules/@esbuild/win32-x64 Completed in 2593ms
+478 timing reify:unpack Completed in 2595ms
+479 timing reify:unretire Completed in 0ms
+480 timing build:queue Completed in 3ms
+481 timing build:link:node_modules/esbuild Completed in 12ms
+482 timing build:link:node_modules/rollup Completed in 11ms
+483 timing build:link:node_modules/vite Completed in 11ms
+484 timing build:link Completed in 12ms
+485 info run esbuild@0.21.5 postinstall node_modules/esbuild node install.js
+486 info run esbuild@0.21.5 postinstall { code: 0, signal: null }
+487 timing build:run:postinstall:node_modules/esbuild Completed in 2456ms
+488 timing build:run:postinstall Completed in 2456ms
+489 timing build:deps Completed in 2471ms
+490 timing build Completed in 2471ms
+491 timing reify:build Completed in 2472ms
+492 timing reify:trash Completed in 20ms
+493 timing reify:save Completed in 15ms
+494 timing reify Completed in 46787ms
+495 silly ADD node_modules/@types/estree
+496 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+497 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+498 silly ADD
+499 silly ADD
+500 silly ADD
+501 silly ADD
+502 silly ADD
+503 silly ADD
+504 silly ADD
+505 silly ADD
+506 silly ADD
+507 silly ADD
+508 silly ADD
+509 silly ADD
+510 silly ADD
+511 silly ADD
+512 silly ADD
+513 silly ADD
+514 silly ADD
+515 silly ADD
+516 silly ADD
+517 silly ADD
+518 silly ADD
+519 silly ADD
+520 silly ADD
+521 silly ADD node_modules/@esbuild/win32-x64
+522 silly ADD
+523 silly ADD
+524 silly ADD
+525 silly ADD
+526 silly ADD
+527 silly ADD
+528 silly ADD
+529 silly ADD
+530 silly ADD
+531 silly ADD
+532 silly ADD
+533 silly ADD
+534 silly ADD
+535 silly ADD
+536 silly ADD
+537 silly ADD
+538 silly ADD
+539 silly ADD
+540 silly ADD
+541 silly ADD
+542 silly ADD
+543 silly ADD
+544 silly ADD node_modules/rollup
+545 silly ADD node_modules/esbuild
+546 silly ADD
+547 silly ADD
+548 silly ADD
+549 silly ADD
+550 silly ADD
+551 silly ADD
+552 silly ADD
+553 silly ADD
+554 silly ADD
+555 silly ADD
+556 silly ADD
+557 silly CHANGE node_modules/vite
+558 silly REMOVE node_modules/tinyglobby
+559 silly REMOVE node_modules/rolldown
+560 silly REMOVE node_modules/picomatch
+561 silly REMOVE node_modules/fdir
+562 silly REMOVE node_modules/@rolldown/pluginutils
+563 silly REMOVE node_modules/@oxc-project/types
+564 timing command:install Completed in 46791ms
+565 verbose exit 0
+566 timing npm Completed in 47045ms
+567 info ok
